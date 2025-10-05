@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variabel</title>
+</head>
+<body>
+    <?php
+    $nama = "Tegar";
+    $instituut = "widya pratama";
+    echo "nama:";
+    echo $nama;
+    echo "<br>";
+    echo "instituut:";
+     echo $instituut;
+    ?>
+    
+</body>
+</html>
